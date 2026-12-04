@@ -1,14 +1,37 @@
-<img width="640" height="180" alt="code-editor" src="https://github.com/user-attachments/assets/8642885a-dfb6-40b4-bf70-890ebedcb2d7" />
-<img width="640" height="180" alt="matrix-coding" src="https://github.com/user-attachments/assets/d8a52018-ff60-42ac-88b2-1913d79b9b2d" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/8642885a-dfb6-40b4-bf70-890ebedcb2d7" alt="Animação de um editor de código" width="640">
 
-# Olá, bem vindo
+  <!-- Quando quiser colocar sua foto, adicione perfil.jpg na raiz do repositório e retire os marcadores deste comentário.
+  <img src="./perfil.jpg" alt="Foto de Renan Rodrigues" width="144">
+  -->
 
-![Animação de código](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=35C9A6&center=true&vCenter=true&width=600&lines=console.log(%22Oi%2C+eu+sou+Renan%22)%3BEstudando+JavaScript%2C+React+e+Node.js)
+  <h1>Oi, eu sou o Renan</h1>
+  <p><strong>Desenvolvimento web · Python · Suporte técnico</strong></p>
+  <p>Estudante de Informática para Internet no SENAI de Taguatinga, em Brasília.</p>
+  <a href="https://rodriguesrenan.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-176557?style=for-the-badge" alt="Visitar meu portfólio"></a>
+  <a href="https://www.linkedin.com/in/renan-rodrigues-297194319/"><img src="https://img.shields.io/badge/LinkedIn-1C4670?style=for-the-badge" alt="Ver meu LinkedIn"></a>
+</div>
 
-Eu me chamo Renan, faço curso Técnico em Informática para Internet no SENAI e estudo desenvolvimento web fullstack. Além disso, também tenho algumas habilidades com C++ e C#. Nos meus projetos, tenho usado bastante JavaScript, TypeScript, React, Next.js e Node.js.
+## Sobre mim
 
-Ainda não trabalhei na área e estou em busca da minha primeira oportunidade.
+Comecei desmontando, montando e consertando PCs. Hoje faço sites e APIs, e gosto de acompanhar o caminho inteiro de um projeto, da interface ao banco de dados. Estou buscando minha primeira oportunidade em TI, com interesse em desenvolvimento web e suporte técnico.
 
-- [Meu portfólio](https://rodriguesrenan.netlify.app)
-- Inglês avançado
-- Mandarim básico
+## Projetos
+
+| Projeto | O que fiz |
+| --- | --- |
+| [Você com Você ↗](https://vocecomvoce.site/) | Fiz o site de uma mentoria como freelancer e integrei pagamentos pelo Mercado Pago. Usei React e TypeScript na interface, com Node.js, Express e PostgreSQL no back-end. |
+| [Fila de Help Desk](https://github.com/RnN-dev/helpdesk-api) | Criei uma API em Python para organizar chamados por prioridade e guardar o histórico do atendimento até a resolução. |
+| [Controle de Empréstimos](https://github.com/RnN-dev/controle-de-emprestimos-de-aparelhos-empresa) | Montei um painel pra cadastrar equipamentos, acompanhar prazos e registrar devoluções. O SQLite impede dois empréstimos abertos pro mesmo item. |
+
+## Tecnologias que uso
+
+![TypeScript](https://img.shields.io/badge/TypeScript-24364D?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-24364D?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24364D?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-24364D?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-24364D?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-24364D?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24364D?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-24364D?style=flat-square&logo=sqlite&logoColor=white)
+
+Também estudo JavaScript, Next.js, C# e C++.
+
+## Formação e idiomas
+
+- **SENAI de Taguatinga** · Técnico em Informática para Internet em andamento. Operador de Computador com IA (300 h) e minicurso de Machine Learning (40 h).
+- **Cisco** · Networking Basics (27 h).
+- **Idiomas** · Inglês avançado e mandarim básico.
