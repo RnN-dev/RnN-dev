@@ -14,7 +14,7 @@
 
 ## Sobre mim
 
-Comecei desmontando, montando e consertando PCs. Hoje faço sites e APIs, e gosto de acompanhar o caminho inteiro de um projeto, da interface ao banco de dados. Estou buscando minha primeira oportunidade em TI, com interesse em desenvolvimento web e suporte técnico.
+Comecei desmontando, montando e consertando PCs na empresa do meu pai, formatando computadores e aprendendo muito sobre Hardware e Softwares. Hoje faço sites e APIs, e gosto de acompanhar o caminho inteiro de um projeto, da interface ao banco de dados. Estou buscando minha primeira oportunidade em TI, com interesse em desenvolvimento web e suporte técnico.
 
 ## Projetos
 
